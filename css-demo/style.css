@@ -7,22 +7,48 @@ html {
 *:after {
   box-sizing: inherit;
 }
+
+/* ---------------Utility Styles----------------- */
+
+.container {
+  margin: 0;
+  padding:40px
+}
+
+/* ---------------Global Styles----------------- */
 body{ 
   font-family: "Rubik", sans-serif;
-  background-color:#101240;
+  background-color:#45465c;
 }
 main{
   background-color:#fff;
   width:80vw;
+  /* Longform */
+  margin-top:40px;
+  margin-right:auto;
+  margin-bottom:40px;
+  margin-left:auto;
+  
+  /* Shorthand */
+  margin: 40px auto 40px auto;
+  
+  /* Shorthand Top/Bottom | Left/Right */
   margin: 40px auto;
+  
   border: 3px solid #0a96a6;
   border-radius:4px;
 }
 
 header.primary{
-background-color: #8fbdd9;
+background-color: #f4f6f4;
 background-image: url("https://assets.codepen.io/7248/bg_1.png");  
-padding:20px;  
+padding:20px; 
+display:flex;  
+flex-direction:row;  
+}
+
+header.primary .hgroup{
+  width:70%;
 }
 
 header.primary h1{
@@ -33,10 +59,59 @@ header.primary h2{
   color:#fff;
   text-shadow:1px 1px #000;
   margin:0;
+  font-size: 1.8rem;
+  font-weight:normal;
 }
 
 header.primary h1 a{
   color:#ffffff;
   text-decoration:none;
   text-shadow:1px 1px #000;
+  font-size: 2.6rem;
+  font-weight:normal;
 }
+
+header.primary nav{
+  width:30%;
+  color:white;
+}
+
+header.primary nav ul{
+  list-style-type: none;
+  margin:0;
+  padding:0;
+}
+
+header.primary nav ul li{
+  margin-bottom:10px;
+}
+
+header.primary nav a{
+ display:block; 
+ color:#ffffff; 
+ text-decoration:none;
+ border: 1px solid #3acc8f;
+ padding:10px;
+ background-color:#000000;
+ background-color:rgba(0,0,0,.6);
+text-align:right;
+ border-radius:20px 0 20px 0;
+transition:.5s; 
+}
+
+header.primary nav a:hover{
+  text-decoration:underline;
+  background-color:rgba(0,0,0,1);
+}
+
+#content{
+  line-height:1.5;
+}
+
+#content h2, #content h3{
+  color:#999de0;
+  border-left: 3px solid #dc7507;
+  padding: 7.5px;
+  border-radius: 15px 0;
+}
+
